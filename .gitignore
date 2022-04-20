@@ -14,10 +14,14 @@ ipython_config.py
 .python-version
 
 # Environments
-.env
 
 # Telegram Session File
 *.session
 
 # CSV File 
 *.csv
+
+# Test files
+test*
+config.bat
+node_modules
